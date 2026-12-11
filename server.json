@@ -3,7 +3,7 @@
   "displayName": "Ark Node AI",
   "description": "Hosted MCP server for pay-per-task AI tools funded by M-Pesa or Bitcoin Lightning.",
   "url": "https://api.arknode.ai/mcp",
-  "homepage": "https://arknode.ai/services/developers",
+  "homepage": "https://arknode.ai/services/developers?utm_source=mcp.so",
   "transport": {
     "type": "streamable-http",
     "url": "https://api.arknode.ai/mcp"
